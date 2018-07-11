@@ -53,7 +53,7 @@ little hand-wave-y.
 
 ## Results
 ### UGC 5288
-[[Image(methods2.png)]]
+![UGC 5288](https://fornax.phys.unm.edu/astro/trac/attachment/wiki/GALFAComp/methods2.png)
 
  * Red - ALFALFA + !CleanTools
  * Green - GALFA-HI
@@ -67,7 +67,7 @@ little hand-wave-y.
 The above figure shows the semi-major axis size of the four data sets at different column densities.  At high column densities (> 7x10^19^ atoms cm^-2^), all four data sets are in agreement.  For column densities less than ~5x10^19^ atoms cm^-2^, however, the ALFALFA data set more closely traces the VLA data at a similar spatial resolution.  It is not until column densities less than ~5x10^18^ atoms cm^-2^ before the ALFALFA and VLA begin to diverge.  This divergence is most likely related to truncation/poor sampling in the secondary and lower-order coma lobes.
 
 ### UGC 4115
-[[Image(methods3.png)]]
+![UGC 4115](https://fornax.phys.unm.edu/astro/trac/attachment/wiki/GALFAComp/methods3.png)
 
  * Red - ALFALFA + !CleanTools
  * Green - GALFA-HI
@@ -81,7 +81,7 @@ The above figure shows the semi-major axis size of the four data sets at differe
 This galaxy is similar to UGC 5288 in the sense that at high column densities (> 7x10^19^ atoms cm^-2^), all four data sets are in agreement.  In addition, only the ALFALFA data set more closely traces the VLA data at a similar spatial resolution for column densities less ~5x10^19^ atoms cm^-2^.
 
 ### Sextans B
-[[Image(methods4.png)]]
+![Sextans B](https://fornax.phys.unm.edu/astro/trac/attachment/wiki/GALFAComp/methods4.png)
 
  * Red - ALFALFA + !CleanTools
  * Green - GALFA-HI
